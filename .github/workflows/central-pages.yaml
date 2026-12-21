@@ -11,6 +11,6 @@ permissions:
 
 jobs:
   call-gh-pages:
-    uses: devendra0905/github-workflows/.github/workflows/central-gh-pages.yaml@main
+    uses: devendra0905/github-workflows/.github/workflows/central-gh-pages.yaml@master
     with:
       publish_dir: '.'
