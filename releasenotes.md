@@ -1,4 +1,4 @@
-# CentralRepoTemplate
+# CentralRepo-Template
 
 # Release Notes
 
