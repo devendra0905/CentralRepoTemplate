@@ -1,9 +1,7 @@
 # CentralRepoTemplate
 
 ## Release Notes
-
 ---
-
 **Date:** 21 December 2026
 
 - Initial standardized repository template setup.
