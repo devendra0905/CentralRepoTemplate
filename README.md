@@ -1,22 +1,22 @@
 # CentralRepoTemplate
 
-Starter template repository for creating new DevOps and project repositories with automated **GitHub Pages (`gh-pages`)** deployment already configured.
+Standardized starter template for creating new repositories under `devendra0905`, pre-configured to connect with reusable **GitHub Actions** workflows from `devendra0905/CentralGitHubWorkflow`.
 
-## What's Included
-- `.github/workflows/central-pages.yaml` — Caller workflow that triggers the central reusable workflow (`devendra0905/central-github-workflows/.github/workflows/central-gh-pages.yaml@master`).
-- `releasenotes.md` — Template release notes file that is automatically published as `README.md` on the `gh-pages` branch.
+## Overview
+
+Any repository created from this template starts with a consistent structure and automated CI/CD foundation—without duplicating workflow logic across repos.
+
+- **Centralized Automation:** Pre-configured caller workflows in `.github/workflows/` inherit updates directly from the central workflow repository.
+- **Standardized Setup:** Ready-to-use base structure and release notes tracking (`releasenotes.md`) for clean documentation and deployments.
+- **Scalable by Design:** Easily supports future workflows and automation standards added to the central hub.
 
 ## How to Use This Template
-1. Click **Use this template → Create a new repository** on GitHub.
-2. Name your new repository and create it (public for free GitHub Pages).
-3. Go to **Settings → Actions → General → Workflow permissions**, select **Read and write permissions**, and click **Save**.
-4. Make your first update to `releasenotes.md` on the `master` branch (this triggers the workflow and creates the `gh-pages` branch).
-5. Go to **Settings → Pages**, select **Deploy from a branch** → Branch: `gh-pages` / `/ (root)`, and click **Save**.
 
-## Live Site URL
-Once deployed, your release notes will be live at:
-`https://devendra0905.github.io/<your-repo-name>/`
+1. Click **Use this template** → **Create a new repository** on GitHub.
+2. Name your new repository and create it *(set to Public if using free GitHub Pages)*.
+3. Go to **Settings → Actions → General → Workflow permissions**, select **Read and write permissions**, and click **Save**.
+4. Make your first update on the default branch (`master` or `main`) to trigger the automated workflows.
+5. *(Optional)* If using GitHub Pages, go to **Settings → Pages**, choose **Deploy from a branch** → `gh-pages` / `/ (root)`, and click **Save**.
 
 ## Central Workflow Reference
-Deployment logic is maintained in one place:
-[`devendra0905/central-github-workflows`](https://github.com/devendra0905/central-github-workflows)
+All reusable workflow logic is maintained in one place: `devendra0905/CentralGitHubWorkflow`
