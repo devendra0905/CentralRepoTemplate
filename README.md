@@ -3,7 +3,6 @@
 Standardized starter template for creating new repositories under `devendra0905`, pre-configured to connect with reusable **GitHub Actions** workflows from `devendra0905/CentralGitHubWorkflow`.
 
 ## Overview
-
 Any repository created from this template starts with a consistent structure and automated CI/CD foundation—without duplicating workflow logic across repos.
 
 - **Centralized Automation:** Pre-configured caller workflows in `.github/workflows/` inherit updates directly from the central workflow repository.
@@ -11,7 +10,6 @@ Any repository created from this template starts with a consistent structure and
 - **Scalable by Design:** Easily supports future workflows and automation standards added to the central hub.
 
 ## How to Use This Template
-
 1. Click **Use this template** → **Create a new repository** on GitHub.
 2. Name your new repository and create it *(set to Public if using free GitHub Pages)*.
 3. Go to **Settings → Actions → General → Workflow permissions**, select **Read and write permissions**, and click **Save**.
