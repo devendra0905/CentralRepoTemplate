@@ -10,10 +10,7 @@ Add a short summary of the project, architecture, or lab setup.
 - Tool / Technology 2
 
 ## Repository Structure
-```text
-.
-├── .github/
-│   ├── workflows/        # Centralized CI/CD, lint, security scan, and gh-pages
-│   └── dependabot.yaml   # Automated dependency updates
-├── README.md
-└── releasenotes.md
+- `.github/workflows/` — Centralized CI/CD, lint, security scan, and gh-pages workflows
+- `.github/dependabot.yaml` — Automated dependency updates
+- `README.md` — Project overview and documentation
+- `releasenotes.md` — Release notes and update history
