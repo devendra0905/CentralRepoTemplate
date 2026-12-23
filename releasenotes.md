@@ -2,11 +2,11 @@
 
 ## Release Notes
 
-**Date** - **21 December 2026**
+**Date** - **24 December 2026**
 
 - Initial standardized repository template setup.
-- Pre-configured centralized GitHub Actions workflows (lint, security scan, and gh-pages).
-- Added multi-ecosystem Dependabot configuration (`dependabot.yaml`).
+- Pre-configured centralized GitHub Actions workflows (Pages, Lint, Security Scan).
+- Removed `dependabot.yaml` to keep template-generated repositories clean.
 
 ---
 
