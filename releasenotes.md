@@ -4,7 +4,8 @@
 
 **Date** - **24 December 2026**
 
-- Removed `dependabot.yaml` to keep template-generated repositories clean.
+- Removed `dependabot.yaml` and cleaned up Dependabot references from `README.md` to keep template-generated repositories clean.
+- Renamed caller workflow file from `central-pages.yaml` to `central-gh-pages.yaml` and updated display name to `Deploy to gh-pages`.
 
 ---
 
