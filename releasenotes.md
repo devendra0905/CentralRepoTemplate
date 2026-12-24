@@ -5,7 +5,7 @@
 **Date** - **24 December 2026**
 
 - Initial standardized repository template setup.
-- Pre-configured centralized GitHub Actions workflows (Pages, Lint, Security Scan).
+- Pre-configured centralized GitHub Actions workflows (gh-pages, Lint, Security Scan).
 - Removed `dependabot.yaml` to keep template-generated repositories clean.
 
 ---
