@@ -12,7 +12,7 @@ This repository serves as a ready-to-use template for creating new projects unde
 
 ## Repository Structure
 
-- `.github/workflows/` — Centralized CI/CD, lint, security scan, and gh-pages workflows (`central-gh-pages.yaml`, `lint.yaml`, `security-scan.yaml`)
+- `.github/` — Centralized configuration and reusable GitHub Actions workflows connected to `CentralGitHubWorkflow`.
 - `README.md` — Project overview and documentation
 - `releasenotes.md` — Release notes and update history
 
