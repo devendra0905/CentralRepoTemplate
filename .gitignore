@@ -1,0 +1,41 @@
+# macOS & OS files
+.DS_Store
+Thumbs.db
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets & Environment files
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+secrets.*
+credentials.*
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+crash.log
+override.tf
+override.tf.json
+*.tfplan
+tfplan
+
+# Kubernetes / Helm
+kubeconfig
+*.kubeconfig
+
+# Python / Node / Logs
+__pycache__/
+*.pyc
+node_modules/
+*.log
